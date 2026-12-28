@@ -1,15 +1,11 @@
 
 window.__HK_API__ = "https://hk-coder.vercel.app";
-
-window.__HK_BRAND__ = "BNDA CoDeX";
+window.__HK_BRAND__ = "BNDA";
 window.__HK_SHORT__ = "BNDA";
 window.__HK_PREFIX__ = "BNDA";
-
-window.__HK_LOGO_URL__ = chrome.runtime.getURL("bnda-logo.png");
-
+window.__HK_LOGO_URL__ = "https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk";
 window.__HK_WA_CHANNEL__ = "https://whatsapp.com/channel/0029Vb5nZxj7j6g3Rt4YR32m";
-
-window.__HK_TG_CHANNEL__ = "https://t.me/bnda_Codex";
+window.__HK_TG_CHANNEL__ = "t.me/bnda_Codex";
 window.__HK_FEATURES__ = {"tradeHistoryEdit":true};
 window.__HK_KEY__ = "HK-43R3-6TFU-9KNJ";
 window.__HK_DEV__ = "MDEV-9E7EB3F03610F95B04846828";
@@ -83,7 +79,7 @@ try {
       "html body #fake-txn-content,html body #ft-action-content{background:#fffdf0!important;background-image:none!important;border:2px solid #15181d!important;border-radius:26px!important;color:#15181d!important;box-shadow:0 7px 0 #15181d,0 24px 60px rgba(0,0,0,0.48)!important;}",
       "html body #fake-txn-content .ft-header{background:#fffdf0!important;background-image:none!important;border-bottom:2px solid #15181d!important;border-radius:24px 24px 0 0!important;}",
       "html body #fake-txn-content h3,html body #ft-action-content h4{color:#15181d!important;font-weight:900!important;}",
-      "html body #fake-txn-content h3 span:before{content:''!important;background-color:#6ceab2!important;background-image:url('https://hk-coder.vercel.app/hk-logo.png')!important;background-size:calc(100% - 4px) calc(100% - 4px)!important;background-position:center!important;background-repeat:no-repeat!important;border:2px solid #15181d!important;color:transparent!important;box-shadow:2px 3px 0 #15181d!important;border-radius:11px!important;overflow:hidden!important;}",
+      "html body #fake-txn-content h3 span:before{content:''!important;background-color:#6ceab2!important;background-image:url('https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk')!important;background-size:calc(100% - 4px) calc(100% - 4px)!important;background-position:center!important;background-repeat:no-repeat!important;border:2px solid #15181d!important;color:transparent!important;box-shadow:2px 3px 0 #15181d!important;border-radius:11px!important;overflow:hidden!important;}",
       "html body #ft-close-x,html body #ft-action-close-x{width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;flex:0 0 36px!important;background:#ffffff!important;background-image:none!important;border:2px solid #15181d!important;color:#15181d!important;box-shadow:none!important;border-radius:50%!important;font-size:15px!important;font-weight:900!important;}",
       "html body #fake-txn-content .ft-subtitle{color:#737a76!important;border-bottom:1.5px solid #e6e2d0!important;font-weight:700!important;}",
       "html body #fake-txn-content .ft-subtitle:before{background:#16a34a!important;box-shadow:none!important;}",
@@ -718,7 +714,7 @@ return;
     overlay.innerHTML = `
       <div style="width:100%;max-width:400px;background:linear-gradient(180deg,#14191e 0%,#0c1013 45%,#070a0d 100%);border-radius:24px;border:2px solid #363e46;padding:28px 24px 22px;box-shadow:0 20px 45px rgba(0,0,0,0.8),0 0 25px rgba(101,231,174,0.22);color:#fff;box-sizing:border-box;">
         <div style="text-align:center;margin-bottom:17px;">
-          <div style="width:48px;height:48px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:13px;background:#65e7ae;box-shadow:3px 3px 0 #15181d;font-size:14px;font-weight:900;"><img src="https://hk-coder.vercel.app/hk-logo.png" alt="HK CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
+          <div style="width:48px;height:48px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:13px;background:#65e7ae;box-shadow:3px 3px 0 #15181d;font-size:14px;font-weight:900;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <h2 style="font-size:18px;font-weight:900;margin:0 0 5px;">Enter License Key</h2>
           <p style="font-size:10px;color:#66706b;font-weight:800;text-transform:uppercase;">HK CODER · Secure activation</p>
         </div>
@@ -727,8 +723,8 @@ return;
         <button id="__qx_key_btn__" style="width:100%;min-height:44px;padding:12px;border-radius:12px;border:2px solid #15181d;background:#65e7ae;color:#10251c;font-size:12px;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 #15181d;-webkit-appearance:none;">Activate Key</button>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:13px;">
           <a href="${(window.__HK_WA_CHANNEL__ || "#")}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px;border-radius:10px;background:#bff5d8;border:1.5px solid #15181d;color:#15181d;box-shadow:2px 2px 0 #15181d;text-decoration:none;text-align:center;font-size:9px;font-weight:900;">Buy on WhatsApp</a>
-          <a href="${(window.__BNDA_TG_CHANNEL__ || "#")}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px;border-radius:10px;background:#cbe9ff;border:1.5px solid #15181d;color:#15181d;box-shadow:2px 2px 0 #15181d;text-decoration:none;text-align:center;font-size:9px;font-weight:900;">Buy on Telegram</a>
-          <a href="${(window.__BNDA_TG_CHANNEL__ || "#")}" target="_blank" rel="noopener" style="grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px;border-radius:10px;background:#65e7ae;border:1.5px solid #15181d;color:#15181d;box-shadow:2px 2px 0 #15181d;text-decoration:none;text-align:center;font-size:10px;font-weight:900;">Join for Free License</a>
+          <a href="${(window.__HK_TG_CHANNEL__ || "#")}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px;border-radius:10px;background:#cbe9ff;border:1.5px solid #15181d;color:#15181d;box-shadow:2px 2px 0 #15181d;text-decoration:none;text-align:center;font-size:9px;font-weight:900;">Buy on Telegram</a>
+          <a href="${(window.__HK_TG_CHANNEL__ || "#")}" target="_blank" rel="noopener" style="grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px;border-radius:10px;background:#65e7ae;border:1.5px solid #15181d;color:#15181d;box-shadow:2px 2px 0 #15181d;text-decoration:none;text-align:center;font-size:10px;font-weight:900;">Join for Free License</a>
         </div>
       </div>
     `;
@@ -998,7 +994,7 @@ return;
     pop.innerHTML = `
       <div style="width:100%;max-width:390px;max-height:91vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:22px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:11px;padding:14px 15px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
-          <div style="width:39px;height:39px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:11px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 11px 'Space Grotesk',sans-serif;"><img src="https://hk-coder.vercel.app/hk-logo.png" alt="HK CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
+          <div style="width:39px;height:39px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:11px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 11px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;letter-spacing:1px;">HK CODER · DEMO PREVIEW</div><div style="margin-top:2px;font:900 17px 'Space Grotesk',sans-serif;">Transaction Panel</div></div>
           <button id="__qx_transaction_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
@@ -1386,7 +1382,7 @@ return;
     pop.innerHTML = `
       <div style="width:100%;max-width:390px;max-height:88vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 13px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
-          <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://hk-coder.vercel.app/hk-logo.png" alt="HK CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
+          <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">HK CODER · PROFILE</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Leaderboard Analytics</div></div>
           <button id="__qx_lb_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
@@ -1544,7 +1540,7 @@ return;
     pop.innerHTML = `
       <div style="width:100%;max-width:390px;max-height:88vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 13px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
-          <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://hk-coder.vercel.app/hk-logo.png" alt="HK CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
+          <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">HK CODER · BROKER</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Broker Analytics</div></div>
           <button id="__qx_ba_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
@@ -1686,7 +1682,7 @@ return;
       <div class="__qx_scroll">
       <div class="__qx_header">
         <div style="display:flex;align-items:center;gap:11px;">
-          <div class="__qx_brand"><img src="https://hk-coder.vercel.app/hk-logo.png" alt="HK CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
+          <div class="__qx_brand"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <div style="flex:1;min-width:0;">
             <div class="__qx_kicker"><i class="__qx_led"></i> HK CODER · CONTROL MENU</div>
             <h2 class="__qx_title">Quick Settings</h2>
@@ -1702,7 +1698,7 @@ return;
         <div class="__qx_section">
         <div class="__qx_section_head"><span>Your profile <i class="__qx_led"></i></span><span>01</span></div>
         <label>Display name <i class="__qx_led"></i></label>
-        <input id="__qx_name__" type="text" placeholder="e.g. BNDA CoDeX" autocomplete="off" style="width:100%;margin-bottom:11px;outline:none;-webkit-appearance:none;"/>
+        <input id="__qx_name__" type="text" placeholder="e.g. HK CODER" autocomplete="off" style="width:100%;margin-bottom:11px;outline:none;-webkit-appearance:none;"/>
         <label>Market region <i class="__qx_led"></i></label>
         <select id="__qx_flag__" style="width:100%;outline:none;cursor:pointer;-webkit-appearance:none;">
           <option value="flag-pk">&#127477;&#127472; Pakistan</option>
@@ -1801,10 +1797,10 @@ return;
           </label>
         </div>` : ""}
         <div class="__qx_contacts">
-          <a class="__qx_contact __qx_contact_wa" href="${(window.__BNDA_WA_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>💬</span> WhatsApp</a>
-          <a class="__qx_contact __qx_contact_tg" href="${(window.__BNDA_TG_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>✈️</span> Telegram</a>
+          <a class="__qx_contact __qx_contact_wa" href="${(window.__HK_WA_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>💬</span> WhatsApp</a>
+          <a class="__qx_contact __qx_contact_tg" href="${(window.__HK_TG_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>✈️</span> Telegram</a>
         </div>
-        <div class="__qx_footer"><span>BNDA CODER</span><span>Settings apply instantly</span></div>
+        <div class="__qx_footer"><span>HK CODER</span><span>Settings apply instantly</span></div>
       </div></div>`;
     overlay.appendChild(sheet);
     document.body.appendChild(overlay);
@@ -1936,7 +1932,7 @@ return;
         <div style="width:100%;max-width:380px;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border-radius:22px;border:2px solid #2d3640;padding:24px 20px 20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#fff;box-sizing:border-box;">
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
             <div style="width:44px;height:44px;border:2px solid #15181d;border-radius:13px;background:#65e7ae;display:flex;align-items:center;justify-content:center;font-size:21px;box-shadow:2px 2px 0 #15181d;">💰</div>
-            <div><div style="font-size:9px;color:#66706b;text-transform:uppercase;font-weight:800;letter-spacing:1px;">BNDA CODER · BALANCE</div>
+            <div><div style="font-size:9px;color:#66706b;text-transform:uppercase;font-weight:800;letter-spacing:1px;">HK CODER · BALANCE</div>
             <h2 style="font-size:17px;font-weight:900;color:#fff;margin:3px 0 0;">Edit Demo Balance</h2></div>
           </div>
           <label style="display:block;margin-bottom:6px;color:#66706b;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.65px;">Display amount</label>
@@ -6503,7 +6499,7 @@ return;
   };
   if (!document.getElementById("fake-txn-modal")) {
     var _ftOuter = document.createElement("div");
-    _ftOuter.innerHTML = `<div id="fake-txn-modal"><div id="fake-txn-content"><div class="ft-header"><h3><span>Transaction Panel</span></h3><button id="ft-close-x" type="button" aria-label="Close">&#10005;</button></div><div class="ft-subtitle">Transaction Editor by ${_fbrand}</div><input type="hidden" id="ft-edit-id" value=""><div class="ft-group"><label>Type</label><select id="ft-type"><option value="Deposit">Deposit</option><option value="Payout">Payout</option></select></div><div class="ft-group"><label>Amount</label><input type="text" id="ft-amount" value="18.00"></div><div class="ft-group"><label>Method</label><select id="ft-method"><option value="Easypaisa">Easypaisa</option><option value="USDT (TRC-20)">USDT (TRC-20)</option><option value="USDT (BEP-20)">USDT (BEP-20)</option><option value="Jazzcash">Jazzcash</option><option value="Binance Pay">Binance Pay</option></select></div><div class="ft-group"><label>Status</label><select id="ft-status"><option value="Successed">Successed</option><option value="Failed">Failed</option><option value="Processing">Processing</option><option value="Waiting confirmation">Waiting confirmation</option><option value="Waiting confirmation 5m">Waiting confirmation 5m</option></select></div><div class="ft-group"><label>Select Date (Calendar)</label><input type="date" id="ft-date"></div><div class="ft-group"><label>Select Time (Hours : Minutes : Seconds)</label><div class="ft-time-row"><select id="ft-hour"></select><select id="ft-min"></select><select id="ft-sec"></select></div></div><div class="ft-btns"><button id="ft-submit">Save / Generate</button><button id="ft-clear">Clear Fake</button><button id="ft-clear-orig">Clear Original</button><button id="ft-cancel">Close</button></div><div class="ft-admin-contacts"><div class="ft-admin-box"><a href="${(window.__BNDA_TG_CHANNEL__ || "#")}" target="_blank" class="ft-admin-btn ft-tg-btn">Telegram</a><div class="ft-admin-val">@${_ftg}</div></div><div class="ft-admin-box"><a href="${(window.__BNDA_WA_CHANNEL__ || "#")}" target="_blank" class="ft-admin-btn ft-wa-btn">WhatsApp</a><div class="ft-admin-val">${_fwa}</div></div></div></div></div><div id="ft-action-modal"><div id="ft-action-content"><h4><span>Manage Transaction</span><button id="ft-action-close-x" type="button" aria-label="Close">&#10005;</button></h4><div class="ft-action-btns"><button id="ft-edit-btn">Edit</button><button id="ft-del-btn">Delete</button></div><button id="ft-action-close">Cancel</button></div></div>`;
+    _ftOuter.innerHTML = `<div id="fake-txn-modal"><div id="fake-txn-content"><div class="ft-header"><h3><span>Transaction Panel</span></h3><button id="ft-close-x" type="button" aria-label="Close">&#10005;</button></div><div class="ft-subtitle">Transaction Editor by ${_fbrand}</div><input type="hidden" id="ft-edit-id" value=""><div class="ft-group"><label>Type</label><select id="ft-type"><option value="Deposit">Deposit</option><option value="Payout">Payout</option></select></div><div class="ft-group"><label>Amount</label><input type="text" id="ft-amount" value="18.00"></div><div class="ft-group"><label>Method</label><select id="ft-method"><option value="Easypaisa">Easypaisa</option><option value="USDT (TRC-20)">USDT (TRC-20)</option><option value="USDT (BEP-20)">USDT (BEP-20)</option><option value="Jazzcash">Jazzcash</option><option value="Binance Pay">Binance Pay</option></select></div><div class="ft-group"><label>Status</label><select id="ft-status"><option value="Successed">Successed</option><option value="Failed">Failed</option><option value="Processing">Processing</option><option value="Waiting confirmation">Waiting confirmation</option><option value="Waiting confirmation 5m">Waiting confirmation 5m</option></select></div><div class="ft-group"><label>Select Date (Calendar)</label><input type="date" id="ft-date"></div><div class="ft-group"><label>Select Time (Hours : Minutes : Seconds)</label><div class="ft-time-row"><select id="ft-hour"></select><select id="ft-min"></select><select id="ft-sec"></select></div></div><div class="ft-btns"><button id="ft-submit">Save / Generate</button><button id="ft-clear">Clear Fake</button><button id="ft-clear-orig">Clear Original</button><button id="ft-cancel">Close</button></div><div class="ft-admin-contacts"><div class="ft-admin-box"><a href="${(window.__HK_TG_CHANNEL__ || "#")}" target="_blank" class="ft-admin-btn ft-tg-btn">Telegram</a><div class="ft-admin-val">@${_ftg}</div></div><div class="ft-admin-box"><a href="${(window.__HK_WA_CHANNEL__ || "#")}" target="_blank" class="ft-admin-btn ft-wa-btn">WhatsApp</a><div class="ft-admin-val">${_fwa}</div></div></div></div></div><div id="ft-action-modal"><div id="ft-action-content"><h4><span>Manage Transaction</span><button id="ft-action-close-x" type="button" aria-label="Close">&#10005;</button></h4><div class="ft-action-btns"><button id="ft-edit-btn">Edit</button><button id="ft-del-btn">Delete</button></div><button id="ft-action-close">Cancel</button></div></div>`;
     document.body.appendChild(_ftOuter);
   }
   // Keep a live reference so we can re-attach after SPA navigation wipes it
