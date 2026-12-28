@@ -679,13 +679,13 @@ window.__HK_API__ = "https://hk-coder.vercel.app";
       var raw = localStorage.getItem("qx_lic_cache");
       if (raw) {
         var c = JSON.parse(raw);
-        var name = (c && c.name) || "HK CODER USER";
+        var name = (c && c.name) || "BNDA CODER USER";
         var exp = (c && c.expireAt) || Date.now() + 30 * 24 * 60 * 60 * 1000;
         if (exp && exp < Date.now()) return { valid: false, expired: true };
         return { valid: true, name: name, expireAt: exp };
       }
     } catch (e) {}
-    return { valid: true, name: "HK CODER USER", expireAt: Date.now() + 30 * 24 * 60 * 60 * 1000 };
+    return { valid: true, name: "BNDA CoDeX USER", expireAt: Date.now() + 30 * 24 * 60 * 60 * 1000 };
   }
 
   function redirectToWhatsappAfterDelay(message, configuredChannelUrl) {
@@ -716,9 +716,9 @@ return;
         <div style="text-align:center;margin-bottom:17px;">
           <div style="width:48px;height:48px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:13px;background:#65e7ae;box-shadow:3px 3px 0 #15181d;font-size:14px;font-weight:900;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <h2 style="font-size:18px;font-weight:900;margin:0 0 5px;">Enter License Key</h2>
-          <p style="font-size:10px;color:#66706b;font-weight:800;text-transform:uppercase;">HK CODER · Secure activation</p>
+          <p style="font-size:10px;color:#66706b;font-weight:800;text-transform:uppercase;">BNDA CoDeX · Secure activation</p>
         </div>
-        <input id="__qx_key_input__" type="text" placeholder="HK-XXXX-XXXX-XXXX" autocomplete="off" style="width:100%;height:46px;padding:0 13px;border-radius:12px;border:1.5px solid #25292f;background:#fff;color:#15181d;font-size:13px;font-weight:800;box-sizing:border-box;outline:none;font-family:monospace;text-align:center;-webkit-appearance:none;"/>
+        <input id="__qx_key_input__" type="text" placeholder="BNDA-XXXX-XXXX-XXXX" autocomplete="off" style="width:100%;height:46px;padding:0 13px;border-radius:12px;border:1.5px solid #25292f;background:#fff;color:#15181d;font-size:13px;font-weight:800;box-sizing:border-box;outline:none;font-family:monospace;text-align:center;-webkit-appearance:none;"/>
         <div id="__qx_key_err__" style="font-size:11px;color:#9d3e34;min-height:18px;margin:7px 0 3px;text-align:center;font-weight:700;"></div>
         <button id="__qx_key_btn__" style="width:100%;min-height:44px;padding:12px;border-radius:12px;border:2px solid #15181d;background:#65e7ae;color:#10251c;font-size:12px;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 #15181d;-webkit-appearance:none;">Activate Key</button>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:13px;">
@@ -872,7 +872,7 @@ return;
         titleColor: "#facc15",
         border: "rgba(250,204,21,0.2)",
         bg: "linear-gradient(160deg,#1a1500,#2d2200)",
-        body: "Your subscription has ended. Renew to continue using HK CODER.",
+        body: "Your subscription has ended. Renew to continue using BNDA CoDeX.",
         cta: "Contact us to renew:",
       },
       device: {
@@ -903,7 +903,7 @@ return;
 
   // --- Default CONFIG (popup se override hoga) ---
   let CONFIG = {
-    lname: "HK CODER",
+    lname: "BNDA",
     iblafp: "50000",
     customPosition: "+100",
     flagCode: "flag-pk",
@@ -995,7 +995,7 @@ return;
       <div style="width:100%;max-width:390px;max-height:91vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:22px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:11px;padding:14px 15px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
           <div style="width:39px;height:39px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:11px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 11px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
-          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;letter-spacing:1px;">HK CODER · DEMO PREVIEW</div><div style="margin-top:2px;font:900 17px 'Space Grotesk',sans-serif;">Transaction Panel</div></div>
+          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;letter-spacing:1px;">BNDA · DEMO PREVIEW</div><div style="margin-top:2px;font:900 17px 'Space Grotesk',sans-serif;">Transaction Panel</div></div>
           <button id="__qx_transaction_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
         <div style="padding:13px;">
@@ -1383,7 +1383,7 @@ return;
       <div style="width:100%;max-width:390px;max-height:88vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 13px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
           <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
-          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">HK CODER · PROFILE</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Leaderboard Analytics</div></div>
+          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">BNDA · PROFILE</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Leaderboard Analytics</div></div>
           <button id="__qx_lb_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
         <div style="padding:12px;">
@@ -1541,7 +1541,7 @@ return;
       <div style="width:100%;max-width:390px;max-height:88vh;overflow-y:auto;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border:2px solid #2d3640;border-radius:20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#e6edf3;box-sizing:border-box;">
         <div style="position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 13px;background:linear-gradient(180deg,#1e2630 0%,#151b22 100%);border-bottom:2px solid #28333e;">
           <div style="width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid #15181d;border-radius:10px;background:#65e7ae;box-shadow:2px 2px 0 #15181d;font:900 10px 'Space Grotesk',sans-serif;"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
-          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">HK CODER · BROKER</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Broker Analytics</div></div>
+          <div style="min-width:0;flex:1;"><div style="font-size:8px;color:#66706b;text-transform:uppercase;font-weight:900;">BNDA · BROKER</div><div style="font:900 15px 'Space Grotesk',sans-serif;margin-top:2px;">Broker Analytics</div></div>
           <button id="__qx_ba_close__" aria-label="Close" style="width:34px;height:34px;border:2px solid #15181d;border-radius:50%;background:linear-gradient(180deg,#2b333c 0%,#161b20 100%);border:2px solid #3d4956;color:#cbd5e1;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);font-weight:900;cursor:pointer;">&#10005;</button>
         </div>
         <div style="padding:12px;">
@@ -1684,7 +1684,7 @@ return;
         <div style="display:flex;align-items:center;gap:11px;">
           <div class="__qx_brand"><img src="https://drive.google.com/file/d/1quYuzWcpZzM6c9COlePDKso9mvFEZdwl/view?usp=drivesdk" alt="BNDA CODER" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:7px;"/></div>
           <div style="flex:1;min-width:0;">
-            <div class="__qx_kicker"><i class="__qx_led"></i> HK CODER · CONTROL MENU</div>
+            <div class="__qx_kicker"><i class="__qx_led"></i> BNDA · CONTROL MENU</div>
             <h2 class="__qx_title">Quick Settings</h2>
           </div>
           <div class="__qx_status_wrap">
@@ -1698,7 +1698,7 @@ return;
         <div class="__qx_section">
         <div class="__qx_section_head"><span>Your profile <i class="__qx_led"></i></span><span>01</span></div>
         <label>Display name <i class="__qx_led"></i></label>
-        <input id="__qx_name__" type="text" placeholder="e.g. HK CODER" autocomplete="off" style="width:100%;margin-bottom:11px;outline:none;-webkit-appearance:none;"/>
+        <input id="__qx_name__" type="text" placeholder="e.g. BNDA" autocomplete="off" style="width:100%;margin-bottom:11px;outline:none;-webkit-appearance:none;"/>
         <label>Market region <i class="__qx_led"></i></label>
         <select id="__qx_flag__" style="width:100%;outline:none;cursor:pointer;-webkit-appearance:none;">
           <option value="flag-pk">&#127477;&#127472; Pakistan</option>
@@ -1800,7 +1800,7 @@ return;
           <a class="__qx_contact __qx_contact_wa" href="${(window.__HK_WA_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>💬</span> WhatsApp</a>
           <a class="__qx_contact __qx_contact_tg" href="${(window.__HK_TG_CHANNEL__ || "#")}" target="_blank" rel="noreferrer"><span>✈️</span> Telegram</a>
         </div>
-        <div class="__qx_footer"><span>HK CODER</span><span>Settings apply instantly</span></div>
+        <div class="__qx_footer"><span>BNDA</span><span>Settings apply instantly</span></div>
       </div></div>`;
     overlay.appendChild(sheet);
     document.body.appendChild(overlay);
@@ -1932,7 +1932,7 @@ return;
         <div style="width:100%;max-width:380px;background:linear-gradient(180deg,#181e24 0%,#101418 50%,#090c0f 100%);border-radius:22px;border:2px solid #2d3640;padding:24px 20px 20px;box-shadow:0 25px 70px rgba(0,0,0,.85),0 0 20px rgba(46,204,113,.15);color:#fff;box-sizing:border-box;">
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
             <div style="width:44px;height:44px;border:2px solid #15181d;border-radius:13px;background:#65e7ae;display:flex;align-items:center;justify-content:center;font-size:21px;box-shadow:2px 2px 0 #15181d;">💰</div>
-            <div><div style="font-size:9px;color:#66706b;text-transform:uppercase;font-weight:800;letter-spacing:1px;">HK CODER · BALANCE</div>
+            <div><div style="font-size:9px;color:#66706b;text-transform:uppercase;font-weight:800;letter-spacing:1px;">BNDA · BALANCE</div>
             <h2 style="font-size:17px;font-weight:900;color:#fff;margin:3px 0 0;">Edit Demo Balance</h2></div>
           </div>
           <label style="display:block;margin-bottom:6px;color:#66706b;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.65px;">Display amount</label>
@@ -3837,7 +3837,7 @@ return;
         }
       }
     } catch (err) {
-      console.warn("HK CODER: Fullscreen toggle error:", err);
+      console.warn("BNDA: Fullscreen toggle error:", err);
     }
   }
 
@@ -6449,7 +6449,7 @@ return;
   // Read the same values from the window globals set by the script delivery route.
   var _fwa = (window.__HK_WA_CHANNEL__ && window.__HK_WA_CHANNEL__.length > 4) ? window.__HK_WA_CHANNEL__ : "";
   var _ftg = (window.__HK_TG_CHANNEL__ && window.__HK_TG_CHANNEL__.length > 2) ? window.__HK_TG_CHANNEL__ : "";
-  var _fbrand = (window.__HK_BRAND__ && window.__HK_BRAND__.length > 0) ? window.__HK_BRAND__ : "HK CODER";
+  var _fbrand = (window.__HK_BRAND__ && window.__HK_BRAND__.length > 0) ? window.__HK_BRAND__ : "BNDA";
   var _fshort = (window.__HK_SHORT__ && window.__HK_SHORT__.length > 0) ? window.__HK_SHORT__ : "HK";
   if (!document.getElementById("fake-txn-style")) {
     const s = document.createElement("style");
